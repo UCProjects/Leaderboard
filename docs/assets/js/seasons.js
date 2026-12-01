@@ -29,30 +29,30 @@ async function fetchJson(url) {
   return res.json();
 }
 
+function element(tag, className, text) {
+  const el = document.createElement(tag);
+  if (className) el.className = className;
+  if (text !== undefined) el.textContent = text;
+  return el;
+}
+
 function playerNode(id, name) {
-  const el = document.createElement('span');
+  const el = element('span', '', name);
   el.title = `ID: ${id}`;
-  el.textContent = name;
   return el;
 }
 
 function divisionNode(label) {
   const { text, title } = divisionCell(label);
-  const el = document.createElement('span');
-  el.textContent = text;
+  const el = element('span', '', text);
   if (title) el.title = title;
   return el;
 }
 
 function tableNode(rows, limit) {
-  const table = document.createElement('table');
-  table.className = 'leaderboard';
+  const table = element('table', 'leaderboard');
   const head = table.createTHead().insertRow();
-  columns.forEach((name) => {
-    const th = document.createElement('th');
-    th.textContent = name;
-    head.append(th);
-  });
+  columns.forEach((name) => head.append(element('th', '', name)));
   const body = table.createTBody();
   rows.slice(0, limit).forEach(([id, name, level, division, elo, wins, losses], i) => {
     const tr = body.insertRow();
@@ -63,69 +63,51 @@ function tableNode(rows, limit) {
   return table;
 }
 
-function showRows(body, note, rows, limit) {
-  body.replaceChildren(note, tableNode(rows, limit));
+function showRows(target, rows, limit) {
+  target.replaceChildren(tableNode(rows, limit));
   if (rows.length <= limit) return;
-  const more = document.createElement('button');
+  const more = element('button', 'season-more', `Show all ${rows.length} players`);
   more.type = 'button';
-  more.className = 'season-more';
-  more.textContent = `Show all ${rows.length} players`;
-  more.addEventListener('click', () => showRows(body, note, rows, rows.length));
-  body.append(more);
+  more.addEventListener('click', () => showRows(target, rows, rows.length));
+  target.append(more);
 }
 
-async function loadSeason(entry, url) {
-  const body = entry.querySelector('.archive-body');
-  body.textContent = 'Loading...';
-  try {
-    const { at, rows } = await fetchJson(url);
-    const note = document.createElement('p');
-    note.className = 'season-note';
-    note.textContent = `Standings as of ${formatTime(at)}.`;
-    showRows(body, note, rows, pageSize);
-  } catch (e) {
-    body.textContent = 'This season could not be loaded.';
-    delete entry.dataset.loaded;
-  }
-}
-
-function seasonNode(baseUrl, season, { players }) {
-  const entry = document.createElement('details');
-  entry.className = 'archive-entry';
-  entry.id = season;
-  const summary = document.createElement('summary');
-  summary.textContent = `${seasonLabel(season)} (${players} players)`;
-  const body = document.createElement('div');
-  body.className = 'archive-body';
-  entry.append(summary, body);
-  entry.addEventListener('toggle', () => {
-    if (entry.open && !entry.dataset.loaded) {
-      entry.dataset.loaded = 'true';
-      loadSeason(entry, `${baseUrl}/${season}.json`);
-    }
+function pickerNode(seasons) {
+  const years = new Map();
+  seasons.forEach((season) => {
+    const [year, month] = season.split('-');
+    if (!years.has(year)) years.set(year, new Map());
+    years.get(year).set(Number(month), season);
   });
-  return entry;
-}
-
-function yearNode(year, entries) {
-  const node = document.createElement('details');
-  node.className = 'archive-month';
-  const summary = document.createElement('summary');
-  summary.textContent = `${year} (${entries.length})`;
-  const list = document.createElement('div');
-  list.className = 'archive-list';
-  list.append(...entries);
-  node.append(summary, list);
-  return node;
-}
-
-function openSeason(entries, season) {
-  const entry = entries.get(season);
-  if (!entry) return false;
-  entry.closest('.archive-month').open = true;
-  entry.open = true;
-  entry.scrollIntoView();
-  return true;
+  const links = new Map();
+  const groups = new Map();
+  const list = element('div', 'season-years');
+  [...years].sort(([a], [b]) => b.localeCompare(a)).forEach(([year, monthsOfYear]) => {
+    const group = element('div', 'season-year');
+    const heading = element('h3');
+    const toggle = element('button', 'season-year-toggle', year);
+    toggle.type = 'button';
+    toggle.setAttribute('aria-expanded', 'true');
+    toggle.addEventListener('click', () => {
+      toggle.setAttribute('aria-expanded', `${toggle.getAttribute('aria-expanded') !== 'true'}`);
+    });
+    heading.append(toggle);
+    groups.set(year, toggle);
+    group.append(heading);
+    const grid = element('div', 'season-months');
+    months.forEach((name, i) => {
+      const season = monthsOfYear.get(i + 1);
+      if (!season) return;
+      const link = element('a', 'season-month', name.slice(0, 3));
+      link.href = `#${season}`;
+      link.title = seasonLabel(season);
+      links.set(season, link);
+      grid.append(link);
+    });
+    group.append(grid);
+    list.append(group);
+  });
+  return { list, links, groups };
 }
 
 async function start() {
@@ -139,20 +121,89 @@ async function start() {
   }
 
   const seasons = Object.keys(index).sort((a, b) => b.localeCompare(a));
-  const entries = new Map(seasons.map((season) => [season, seasonNode(baseUrl, season, index[season])]));
-  const years = new Map();
-  seasons.forEach((season) => {
-    const year = season.slice(0, 4);
-    if (!years.has(year)) years.set(year, []);
-    years.get(year).push(entries.get(season));
-  });
-  years.forEach((list, year) => root.append(yearNode(year, list)));
+  const { list, links, groups } = pickerNode(seasons);
+  const toggle = element('button', 'season-toggle material-icons', 'calendar_month');
+  toggle.type = 'button';
+  toggle.title = 'Choose a season';
+  toggle.setAttribute('aria-label', 'Choose a season');
+  toggle.setAttribute('aria-expanded', 'false');
+  const current = element('div', 'season-current');
+  const toTop = element('button', '', 'Back to top');
+  const toBottom = element('button', '', 'Go to bottom');
+  const actions = element('div', 'season-actions');
+  actions.append(toTop, toBottom);
+  const panel = element('div', 'season-panel');
+  panel.append(current, list, actions);
+  const picker = element('nav', 'season-picker');
+  picker.setAttribute('aria-label', 'Seasons');
+  picker.append(toggle, panel);
 
-  if (!openSeason(entries, window.location.hash.slice(1))) {
-    root.querySelector('.archive-month').open = true;
-    entries.get(seasons[0]).open = true;
+  const title = element('h2', 'season-title');
+  const note = element('p', 'season-note');
+  const content = element('div', 'season-content');
+  const view = element('section', 'season-view');
+  view.append(title, note, content);
+  root.replaceChildren(picker, view);
+
+  function close() {
+    toggle.setAttribute('aria-expanded', 'false');
   }
-  window.addEventListener('hashchange', () => openSeason(entries, window.location.hash.slice(1)));
+
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', `${toggle.getAttribute('aria-expanded') !== 'true'}`);
+  });
+  toTop.addEventListener('click', () => {
+    close();
+    window.scrollTo({ top: 0 });
+  });
+  toBottom.addEventListener('click', () => {
+    close();
+    window.scrollTo({ top: document.documentElement.scrollHeight });
+  });
+  document.addEventListener('click', (event) => {
+    if (!picker.contains(event.target)) close();
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || toggle.getAttribute('aria-expanded') !== 'true') return;
+    close();
+    toggle.focus();
+  });
+
+  const loaded = new Map();
+  const state = { season: '' };
+
+  async function select(season) {
+    if (season === state.season) return;
+    state.season = season;
+    links.forEach((link, key) => {
+      if (key === season) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
+    groups.forEach((yearToggle, year) => {
+      yearToggle.setAttribute('aria-expanded', `${season.startsWith(`${year}-`)}`);
+    });
+    close();
+    title.textContent = seasonLabel(season);
+    current.textContent = seasonLabel(season);
+    note.textContent = `${index[season].players} players, standings as of ${formatTime(index[season].at)}.`;
+    content.textContent = 'Loading...';
+    try {
+      if (!loaded.has(season)) loaded.set(season, fetchJson(`${baseUrl}/${season}.json`));
+      const { rows } = await loaded.get(season);
+      if (state.season === season) showRows(content, rows, pageSize);
+    } catch (e) {
+      loaded.delete(season);
+      if (state.season === season) content.textContent = 'This season could not be loaded.';
+    }
+  }
+
+  function fromHash() {
+    const season = window.location.hash.slice(1);
+    select(index[season] ? season : seasons[0]);
+  }
+
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
 }
 
 start();
