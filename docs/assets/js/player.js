@@ -82,7 +82,7 @@ function render(name, rows, aliases) {
     const tr = document.createElement('tr');
     const games = row.wins + row.losses;
     [
-      row.active ? `${row.season} (current)` : { text: row.season, href: `${seasonsURL}#${row.season}` },
+      row.active ? { text: row.season, current: true } : { text: row.season, href: `${seasonsURL}#${row.season}` },
       row.rank,
       row.elo,
       row.wins,
@@ -98,6 +98,14 @@ function render(name, rows, aliases) {
         link.href = value.href;
         link.textContent = value.text;
         td.append(link);
+      } else if (value !== null && typeof value === 'object' && value.current) {
+        const live = document.createElement('span');
+        live.className = 'season-live';
+        live.dataset.tooltip = 'Current season';
+        live.tabIndex = 0;
+        live.setAttribute('role', 'img');
+        live.setAttribute('aria-label', 'Current season');
+        td.append(value.text, live);
       } else if (value !== null && typeof value === 'object') {
         td.textContent = value.text;
         if (value.title) td.title = value.title;
