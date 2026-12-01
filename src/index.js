@@ -3,6 +3,7 @@ const login = require('./login.js');
 const log = require('./log.js');
 const { updatePlayers } = require('./players.js');
 const { packHourly } = require('./pack.js');
+const { saveFinal } = require('./seasons.js');
 
 const {
   access,
@@ -131,7 +132,12 @@ async function loadChanges(type = 'daily', skipCommit = '') {
 
   if (!skipCommit) {
     log('Updating the player history');
-    await updatePlayers(rankings, slug);
+    const ended = await updatePlayers(rankings, slug);
+    if (ended) {
+      log(`Season ${ended} ended, saving its final standings`);
+      const final = await saveFinal(ended, slug);
+      log(final ? `Saved ${final.players} players from ${final.at}` : 'No earlier hourly snapshot to save');
+    }
     log('Pruning old snapshots');
     await prune(type);
     if (type === 'hourly') {

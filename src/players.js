@@ -191,6 +191,7 @@ async function updatePlayers(rankings, timestamp, dir = playersDir) {
     await writeFile(currentFile, JSON.stringify(current));
   }));
   await writeFile(metaFile, JSON.stringify(state));
+  return previous && previous.season !== season ? previous.season : undefined;
 }
 
 module.exports = {
