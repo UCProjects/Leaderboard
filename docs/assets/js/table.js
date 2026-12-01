@@ -1,4 +1,5 @@
 import { extra } from './formatter.js';
+import './scroll.js';
 
 const headerKeys = {
   Wins: 'winsRanked',
@@ -13,13 +14,6 @@ export function addHeaders(table) {
     header.append(el);
   });
 }
-
-function markScrolled() {
-  document.documentElement.classList.toggle('scrolled-x', window.scrollX > 0);
-}
-
-window.addEventListener('scroll', markScrolled, { passive: true });
-markScrolled();
 
 export function stickyColumns(table) {
   const rank = table.querySelector('thead th');

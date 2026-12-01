@@ -224,6 +224,20 @@ main {
   }
 }
 
+.player-history {
+  td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background-color: white;
+  }
+
+  th:first-child {
+    left: 0;
+    z-index: 3;
+  }
+}
+
 .scrolled-x .leaderboard {
   th:nth-child(3),
   td:nth-child(3) {
@@ -231,8 +245,16 @@ main {
   }
 }
 
+.scrolled-x .player-history {
+  th:first-child,
+  td:first-child {
+    box-shadow: inset -1px 0 #ddd, 4px 0 6px -4px rgba(0, 0, 0, 0.3);
+  }
+}
+
 @media only screen and (max-width: 960px) {
-  .leaderboard {
+  .leaderboard,
+  .player-history {
     width: auto;
   }
 }

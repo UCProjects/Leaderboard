@@ -1,5 +1,6 @@
 import { extra } from './formatter.js';
 import { divisionCell } from './division.js';
+import './scroll.js';
 
 const shardCount = 128;
 
