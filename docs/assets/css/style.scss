@@ -113,6 +113,14 @@ main {
   .sidebar-nav-item.active {
     font-weight: bold;
   }
+
+  .sidebar-nav-item.source svg {
+    width: 1em;
+    height: 1em;
+    margin-right: 6px;
+    vertical-align: -0.125em;
+    fill: currentColor;
+  }
 }
 
 @media only screen and (max-width: 960px) {
