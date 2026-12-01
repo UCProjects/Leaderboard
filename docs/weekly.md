@@ -2,6 +2,7 @@
 title: Weekly Updates
 layout: page
 category: weekly
+order: 3
 ---
 
 {% assign posts = site.weekly | reverse %}

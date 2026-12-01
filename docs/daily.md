@@ -2,6 +2,7 @@
 title: Daily Updates
 layout: page
 category: daily
+order: 2
 ---
 
 {% assign posts = site.daily | reverse %}

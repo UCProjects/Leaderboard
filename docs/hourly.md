@@ -2,6 +2,7 @@
 title: Hourly Updates
 layout: page
 category: hourly
+order: 1
 ---
 
 {% assign posts = site.hourly | reverse %}
