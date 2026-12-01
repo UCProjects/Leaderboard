@@ -1,5 +1,5 @@
 import columns, { extra } from './formatter.js';
-import { addHeaders, extendTable } from './table.js';
+import { addHeaders, extendTable, stickyColumns } from './table.js';
 
 // TODO: convert to elements
 async function load(url) {
@@ -22,6 +22,7 @@ async function load(url) {
   }) => `<td>${format(entry[key], entry)}</td>`).join('') + extra.map(({ format }) => `<td>${format(entry)}</td>`).join(''));
 
   addHeaders(table);
+  stickyColumns(table);
 
   const safe = window.getComputedStyle(document.querySelector('.mobile-warning')).display === 'none';
   const body = table.querySelector('tbody');

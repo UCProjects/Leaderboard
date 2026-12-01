@@ -14,9 +14,26 @@ export function addHeaders(table) {
   });
 }
 
+function markScrolled() {
+  document.documentElement.classList.toggle('scrolled-x', window.scrollX > 0);
+}
+
+window.addEventListener('scroll', markScrolled, { passive: true });
+markScrolled();
+
+export function stickyColumns(table) {
+  const rank = table.querySelector('thead th');
+  if (!rank) return;
+  const observer = new ResizeObserver(() => {
+    table.style.setProperty('--sticky-left', `${rank.offsetWidth}px`);
+  });
+  observer.observe(rank);
+}
+
 export function extendTable(table) {
   if (table.dataset.extended) return;
   table.dataset.extended = 'true';
+  stickyColumns(table);
   const keys = [...table.querySelectorAll('thead th')]
     .map((el) => headerKeys[el.textContent.trim()]);
   addHeaders(table);

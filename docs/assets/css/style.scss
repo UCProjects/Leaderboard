@@ -200,6 +200,43 @@ main {
   }
 }
 
+.leaderboard {
+  td:first-child,
+  td:nth-child(3) {
+    position: sticky;
+    z-index: 1;
+    background-color: white;
+  }
+
+  th:first-child,
+  th:nth-child(3) {
+    z-index: 3;
+  }
+
+  th:first-child,
+  td:first-child {
+    left: 0;
+  }
+
+  th:nth-child(3),
+  td:nth-child(3) {
+    left: var(--sticky-left, 0);
+  }
+}
+
+.scrolled-x .leaderboard {
+  th:nth-child(3),
+  td:nth-child(3) {
+    box-shadow: inset -1px 0 #ddd, 4px 0 6px -4px rgba(0, 0, 0, 0.3);
+  }
+}
+
+@media only screen and (max-width: 960px) {
+  .leaderboard {
+    width: auto;
+  }
+}
+
 details[open] {
   padding-bottom: 10px;
 }
