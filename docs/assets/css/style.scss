@@ -1,10 +1,40 @@
 ---
 ---
 
+:root {
+  color-scheme: light dark;
+  --bg: white;
+  --text: black;
+  --border: #ddd;
+  --muted: #666;
+  --link: #0645ad;
+  --up: green;
+  --down: red;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #181a1b;
+    --text: #e6e6e6;
+    --border: #383c3f;
+    --muted: #aaa;
+    --link: #8ab4f8;
+    --up: #3fb950;
+    --down: #f85149;
+  }
+}
+
 body {
   margin: 0;
   padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
   /* background-color: rgba(173, 173, 173, 1); (I don't like it.) */
+}
+
+a,
+a:visited {
+  color: var(--link);
 }
 
 .material-icons {
@@ -84,10 +114,10 @@ main {
       cursor: pointer;
       left: 0;
       padding: 5px 2px;
-      border: 1px solid black;
+      border: 1px solid var(--text);
       border-left: none;
       z-index: 5;
-      background-color: rgba(255, 255, 255, 1);
+      background-color: var(--bg);
     }
   }
 
@@ -181,7 +211,7 @@ main {
   th {
     position: sticky;
     top: 0;
-    background-color: white;
+    background-color: var(--bg);
     z-index: 2;
   }
 
@@ -196,7 +226,7 @@ main {
     white-space: nowrap;
     padding: 8px;
     line-height: 1.42857143;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid var(--border);
   }
 }
 
@@ -205,7 +235,7 @@ main {
   td:nth-child(3) {
     position: sticky;
     z-index: 1;
-    background-color: white;
+    background-color: var(--bg);
   }
 
   th:first-child,
@@ -229,7 +259,7 @@ main {
     position: sticky;
     left: 0;
     z-index: 1;
-    background-color: white;
+    background-color: var(--bg);
   }
 
   th:first-child {
@@ -282,14 +312,14 @@ main {
 .scrolled-x .leaderboard {
   th:nth-child(3),
   td:nth-child(3) {
-    box-shadow: inset -1px 0 #ddd, 4px 0 6px -4px rgba(0, 0, 0, 0.3);
+    box-shadow: inset -1px 0 var(--border), 4px 0 6px -4px rgba(0, 0, 0, 0.3);
   }
 }
 
 .scrolled-x .player-history {
   th:first-child,
   td:first-child {
-    box-shadow: inset -1px 0 #ddd, 4px 0 6px -4px rgba(0, 0, 0, 0.3);
+    box-shadow: inset -1px 0 var(--border), 4px 0 6px -4px rgba(0, 0, 0, 0.3);
   }
 }
 
@@ -511,7 +541,7 @@ details[open] {
     background: none;
     border: 0;
     padding: 0 6px;
-    color: #666;
+    color: var(--muted);
     cursor: pointer;
     font-size: inherit;
   }
@@ -554,13 +584,8 @@ details[open] {
 }
 
 .leaderboard a {
-  color: #0645ad;
   text-decoration: underline dotted;
   text-underline-offset: 3px;
-
-  &:visited {
-    color: #0645ad;
-  }
 
   &:hover,
   &:focus-visible {
@@ -569,7 +594,7 @@ details[open] {
 }
 
 [data-change]::after {
-  color: green;
+  color: var(--up);
 }
 
 [data-change]:not([data-change^="-"]):not([data-change="0"])::after {
@@ -578,12 +603,12 @@ details[open] {
 
 [data-change^="-"]:not([data-change="-"])::after {
   content: '▼' attr(data-change);
-  color: red;
+  color: var(--down);
 }
 
 /* Losses increased */
 td:nth-child(7) [data-change]::after {
-  color: red;
+  color: var(--down);
 }
 
 /* For tiny screens (iPhone 5) */
