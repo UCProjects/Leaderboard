@@ -185,7 +185,9 @@ async function start() {
     close();
     title.textContent = seasonLabel(season);
     current.textContent = seasonLabel(season);
-    note.textContent = `${index[season].players} players, standings as of ${formatTime(index[season].at)}.`;
+    const time = element('span', '', formatTime(index[season].at));
+    time.dataset.time = index[season].at;
+    note.replaceChildren(`${index[season].players} players, standings as of `, time, '.');
     content.textContent = 'Loading...';
     try {
       if (!loaded.has(season)) loaded.set(season, fetchJson(`${baseUrl}/${season}.json`));
