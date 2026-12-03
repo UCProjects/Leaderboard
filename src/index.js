@@ -2,6 +2,7 @@ const fs = require('fs');
 const login = require('./login.js');
 const log = require('./log.js');
 const { updatePlayers } = require('./players.js');
+const { updateNames } = require('./names.js');
 const { packHourly } = require('./pack.js');
 const { saveFinal } = require('./seasons.js');
 
@@ -138,6 +139,8 @@ async function loadChanges(type = 'daily', skipCommit = '') {
       const final = await saveFinal(ended, slug);
       log(final ? `Saved ${final.players} players from ${final.at}` : 'No earlier hourly snapshot to save');
     }
+    log('Updating the player name index');
+    log(`Indexed ${await updateNames()} player names`);
     log('Pruning old snapshots');
     await prune(type);
     if (type === 'hourly') {
