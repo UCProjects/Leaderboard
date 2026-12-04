@@ -1,5 +1,19 @@
 [
   {
+    "id": 1692,
+    "username": "strezah",
+    "winsRanked": 79,
+    "lossesRanked": 26,
+    "division": "ULTIMATE_MASTER",
+    "level": 1380,
+    "eloRanked": 1873,
+    "eloChange": 8,
+    "rankChange": 1,
+    "wins": 1,
+    "losses": 0,
+    "rank": 1
+  },
+  {
     "id": 416373,
     "username": "Mirakee",
     "winsRanked": 44,
@@ -8,21 +22,7 @@
     "level": 1677,
     "eloRanked": 1869,
     "eloChange": 0,
-    "rankChange": 0,
-    "wins": 0,
-    "losses": 0,
-    "rank": 1
-  },
-  {
-    "id": 1692,
-    "username": "strezah",
-    "winsRanked": 78,
-    "lossesRanked": 26,
-    "division": "ULTIMATE_MASTER",
-    "level": 1379,
-    "eloRanked": 1865,
-    "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
     "rank": 2
@@ -42,20 +42,6 @@
     "rank": 3
   },
   {
-    "id": 353063,
-    "username": "Sktima",
-    "winsRanked": 64,
-    "lossesRanked": 20,
-    "division": "ULTIMATE_MASTER",
-    "level": 3683,
-    "eloRanked": 1825,
-    "eloChange": -7,
-    "rankChange": 0,
-    "wins": 2,
-    "losses": 2,
-    "rank": 4
-  },
-  {
     "id": 652474,
     "username": "Melody_",
     "winsRanked": 43,
@@ -64,10 +50,10 @@
     "level": 1558,
     "eloRanked": 1824,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 5
+    "rank": 4
   },
   {
     "id": 773086,
@@ -81,6 +67,20 @@
     "rankChange": 1,
     "wins": 0,
     "losses": 0,
+    "rank": 5
+  },
+  {
+    "id": 353063,
+    "username": "Sktima",
+    "winsRanked": 64,
+    "lossesRanked": 22,
+    "division": "ULTIMATE_MASTER",
+    "level": 3684,
+    "eloRanked": 1800,
+    "eloChange": -25,
+    "rankChange": -2,
+    "wins": 0,
+    "losses": 2,
     "rank": 6
   },
   {
@@ -91,10 +91,10 @@
     "division": "HIGH_MASTER",
     "level": 872,
     "eloRanked": 1786,
-    "eloChange": -31,
-    "rankChange": -1,
-    "wins": 4,
-    "losses": 5,
+    "eloChange": 0,
+    "rankChange": 0,
+    "wins": 0,
+    "losses": 0,
     "rank": 7
   },
   {
@@ -114,15 +114,15 @@
   {
     "id": 643390,
     "username": "kaguyita",
-    "winsRanked": 102,
-    "lossesRanked": 59,
+    "winsRanked": 103,
+    "lossesRanked": 61,
     "division": "HIGH_MASTER",
     "level": 625,
-    "eloRanked": 1779,
-    "eloChange": 0,
+    "eloRanked": 1762,
+    "eloChange": -17,
     "rankChange": 0,
-    "wins": 0,
-    "losses": 0,
+    "wins": 1,
+    "losses": 2,
     "rank": 9
   },
   {
@@ -133,10 +133,10 @@
     "division": "HIGH_MASTER",
     "level": 1086,
     "eloRanked": 1757,
-    "eloChange": -4,
+    "eloChange": 0,
     "rankChange": 0,
-    "wins": 1,
-    "losses": 1,
+    "wins": 0,
+    "losses": 0,
     "rank": 10
   },
   {
@@ -189,25 +189,11 @@
     "division": "HIGH_MASTER",
     "level": 920,
     "eloRanked": 1722,
-    "eloChange": 21,
-    "rankChange": 2,
-    "wins": 2,
-    "losses": 0,
-    "rank": 14
-  },
-  {
-    "id": 464161,
-    "username": "MimigmaLP",
-    "winsRanked": 55,
-    "lossesRanked": 35,
-    "division": "HIGH_MASTER",
-    "level": 1083,
-    "eloRanked": 1720,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
-    "rank": 15
+    "rank": 14
   },
   {
     "id": 428886,
@@ -218,9 +204,23 @@
     "level": 1431,
     "eloRanked": 1718,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
+    "rank": 15
+  },
+  {
+    "id": 464161,
+    "username": "MimigmaLP",
+    "winsRanked": 55,
+    "lossesRanked": 36,
+    "division": "HIGH_MASTER",
+    "level": 1083,
+    "eloRanked": 1709,
+    "eloChange": -11,
+    "rankChange": -1,
+    "wins": 0,
+    "losses": 1,
     "rank": 16
   },
   {
@@ -280,6 +280,34 @@
     "rank": 20
   },
   {
+    "id": 139291,
+    "username": "Inert_Joke_here",
+    "winsRanked": 60,
+    "lossesRanked": 44,
+    "division": "HIGH_MASTER",
+    "level": 1534,
+    "eloRanked": 1668,
+    "eloChange": 15,
+    "rankChange": 5,
+    "wins": 2,
+    "losses": 1,
+    "rank": 21
+  },
+  {
+    "id": 692766,
+    "username": "slop netdecker",
+    "winsRanked": 42,
+    "lossesRanked": 30,
+    "division": "HIGH_MASTER",
+    "level": 1247,
+    "eloRanked": 1666,
+    "eloChange": 43,
+    "rankChange": 19,
+    "wins": 5,
+    "losses": 1,
+    "rank": 22
+  },
+  {
     "id": 540690,
     "username": "poon",
     "winsRanked": 51,
@@ -288,10 +316,10 @@
     "level": 2345,
     "eloRanked": 1664,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 21
+    "rank": 23
   },
   {
     "id": 728500,
@@ -302,10 +330,10 @@
     "level": 297,
     "eloRanked": 1660,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 22
+    "rank": 24
   },
   {
     "id": 461232,
@@ -316,10 +344,10 @@
     "level": 461,
     "eloRanked": 1657,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 23
+    "rank": 25
   },
   {
     "id": 148048,
@@ -330,10 +358,10 @@
     "level": 435,
     "eloRanked": 1655,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 24
+    "rank": 26
   },
   {
     "id": 390615,
@@ -344,24 +372,10 @@
     "level": 1620,
     "eloRanked": 1654,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 25
-  },
-  {
-    "id": 139291,
-    "username": "Inert_Joke_here",
-    "winsRanked": 58,
-    "lossesRanked": 43,
-    "division": "HIGH_MASTER",
-    "level": 1534,
-    "eloRanked": 1653,
-    "eloChange": 45,
-    "rankChange": 17,
-    "wins": 4,
-    "losses": 0,
-    "rank": 26
+    "rank": 27
   },
   {
     "id": 773424,
@@ -372,10 +386,10 @@
     "level": 413,
     "eloRanked": 1652,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 27
+    "rank": 28
   },
   {
     "id": 285016,
@@ -386,10 +400,10 @@
     "level": 993,
     "eloRanked": 1652,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 28
+    "rank": 29
   },
   {
     "id": 793100,
@@ -399,11 +413,11 @@
     "division": "HIGH_MASTER",
     "level": 226,
     "eloRanked": 1652,
-    "eloChange": -1,
-    "rankChange": -3,
-    "wins": 1,
-    "losses": 1,
-    "rank": 29
+    "eloChange": 0,
+    "rankChange": -1,
+    "wins": 0,
+    "losses": 0,
+    "rank": 30
   },
   {
     "id": 790059,
@@ -417,7 +431,7 @@
     "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 30
+    "rank": 31
   },
   {
     "id": 353355,
@@ -431,7 +445,7 @@
     "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 31
+    "rank": 32
   },
   {
     "id": 451068,
@@ -445,7 +459,7 @@
     "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 32
+    "rank": 33
   },
   {
     "id": 778381,
@@ -459,7 +473,7 @@
     "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 33
+    "rank": 34
   },
   {
     "id": 784317,
@@ -473,7 +487,7 @@
     "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 34
+    "rank": 35
   },
   {
     "id": 5578,
@@ -487,7 +501,7 @@
     "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 35
+    "rank": 36
   },
   {
     "id": 720046,
@@ -501,7 +515,7 @@
     "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 36
+    "rank": 37
   },
   {
     "id": 611082,
@@ -515,7 +529,7 @@
     "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 37
+    "rank": 38
   },
   {
     "id": 751341,
@@ -529,7 +543,7 @@
     "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 38
+    "rank": 39
   },
   {
     "id": 588912,
@@ -543,7 +557,7 @@
     "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 39
+    "rank": 40
   },
   {
     "id": 710534,
@@ -557,20 +571,6 @@
     "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 40
-  },
-  {
-    "id": 692766,
-    "username": "slop netdecker",
-    "winsRanked": 37,
-    "lossesRanked": 29,
-    "division": "MASTER",
-    "level": 1247,
-    "eloRanked": 1623,
-    "eloChange": 84,
-    "rankChange": 45,
-    "wins": 9,
-    "losses": 2,
     "rank": 41
   },
   {
@@ -582,7 +582,7 @@
     "level": 2575,
     "eloRanked": 1622,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 42
@@ -596,7 +596,7 @@
     "level": 1390,
     "eloRanked": 1618,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 43
@@ -610,7 +610,7 @@
     "level": 1415,
     "eloRanked": 1608,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 44
@@ -624,7 +624,7 @@
     "level": 2224,
     "eloRanked": 1602,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 45
@@ -638,7 +638,7 @@
     "level": 716,
     "eloRanked": 1601,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 46
@@ -652,10 +652,24 @@
     "level": 1585,
     "eloRanked": 1597,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 47
+  },
+  {
+    "id": 753507,
+    "username": "bobios_Morbios",
+    "winsRanked": 18,
+    "lossesRanked": 9,
+    "division": "MASTER",
+    "level": 963,
+    "eloRanked": 1597,
+    "eloChange": 23,
+    "rankChange": 13,
+    "wins": 2,
+    "losses": 0,
+    "rank": 48
   },
   {
     "id": 773880,
@@ -666,10 +680,24 @@
     "level": 366,
     "eloRanked": 1596,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 48
+    "rank": 49
+  },
+  {
+    "id": 402641,
+    "username": "Kaori,,",
+    "winsRanked": 52,
+    "lossesRanked": 53,
+    "division": "MASTER",
+    "level": 946,
+    "eloRanked": 1596,
+    "eloChange": 18,
+    "rankChange": 7,
+    "wins": 2,
+    "losses": 0,
+    "rank": 50
   },
   {
     "id": 780946,
@@ -680,10 +708,10 @@
     "level": 343,
     "eloRanked": 1595,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 49
+    "rank": 51
   },
   {
     "id": 597013,
@@ -694,10 +722,10 @@
     "level": 524,
     "eloRanked": 1592,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 50
+    "rank": 52
   },
   {
     "id": 719356,
@@ -708,10 +736,10 @@
     "level": 1787,
     "eloRanked": 1589,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 51
+    "rank": 53
   },
   {
     "id": 616567,
@@ -722,10 +750,10 @@
     "level": 765,
     "eloRanked": 1583,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 52
+    "rank": 54
   },
   {
     "id": 749461,
@@ -736,10 +764,10 @@
     "level": 792,
     "eloRanked": 1583,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 53
+    "rank": 55
   },
   {
     "id": 773210,
@@ -750,10 +778,10 @@
     "level": 563,
     "eloRanked": 1582,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 54
+    "rank": 56
   },
   {
     "id": 722146,
@@ -764,10 +792,10 @@
     "level": 865,
     "eloRanked": 1581,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 55
+    "rank": 57
   },
   {
     "id": 488804,
@@ -778,24 +806,10 @@
     "level": 494,
     "eloRanked": 1578,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 56
-  },
-  {
-    "id": 402641,
-    "username": "Kaori,,",
-    "winsRanked": 50,
-    "lossesRanked": 53,
-    "division": "MASTER",
-    "level": 945,
-    "eloRanked": 1578,
-    "eloChange": 0,
-    "rankChange": 1,
-    "wins": 0,
-    "losses": 0,
-    "rank": 57
+    "rank": 58
   },
   {
     "id": 750704,
@@ -806,10 +820,10 @@
     "level": 1132,
     "eloRanked": 1577,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 58
+    "rank": 59
   },
   {
     "id": 372074,
@@ -819,11 +833,11 @@
     "division": "MASTER",
     "level": 2442,
     "eloRanked": 1576,
-    "eloChange": -21,
-    "rankChange": -12,
-    "wins": 1,
-    "losses": 3,
-    "rank": 59
+    "eloChange": 0,
+    "rankChange": -1,
+    "wins": 0,
+    "losses": 0,
+    "rank": 60
   },
   {
     "id": 567729,
@@ -834,23 +848,9 @@
     "level": 1109,
     "eloRanked": 1575,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 60
-  },
-  {
-    "id": 753507,
-    "username": "bobios_Morbios",
-    "winsRanked": 16,
-    "lossesRanked": 9,
-    "division": "MASTER",
-    "level": 963,
-    "eloRanked": 1574,
-    "eloChange": -19,
-    "rankChange": -11,
-    "wins": 2,
-    "losses": 4,
     "rank": 61
   },
   {
@@ -862,7 +862,7 @@
     "level": 353,
     "eloRanked": 1573,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 62
@@ -876,7 +876,7 @@
     "level": 963,
     "eloRanked": 1568,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 63
@@ -890,7 +890,7 @@
     "level": 584,
     "eloRanked": 1567,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 64
@@ -904,7 +904,7 @@
     "level": 150,
     "eloRanked": 1566,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 65
@@ -918,7 +918,7 @@
     "level": 1402,
     "eloRanked": 1566,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 66
@@ -932,7 +932,7 @@
     "level": 251,
     "eloRanked": 1566,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 67
@@ -946,7 +946,7 @@
     "level": 312,
     "eloRanked": 1565,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 68
@@ -960,7 +960,7 @@
     "level": 1424,
     "eloRanked": 1561,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 69
@@ -974,7 +974,7 @@
     "level": 778,
     "eloRanked": 1559,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 70
@@ -988,7 +988,7 @@
     "level": 1296,
     "eloRanked": 1558,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 71
@@ -1002,7 +1002,7 @@
     "level": 476,
     "eloRanked": 1556,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 72
@@ -1016,7 +1016,7 @@
     "level": 900,
     "eloRanked": 1556,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 73
@@ -1030,7 +1030,7 @@
     "level": 157,
     "eloRanked": 1555,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 74
@@ -1044,7 +1044,7 @@
     "level": 800,
     "eloRanked": 1555,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 75
@@ -1058,7 +1058,7 @@
     "level": 824,
     "eloRanked": 1553,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 76
@@ -1072,7 +1072,7 @@
     "level": 963,
     "eloRanked": 1550,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 77
@@ -1086,7 +1086,7 @@
     "level": 1702,
     "eloRanked": 1550,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 78
@@ -1100,7 +1100,7 @@
     "level": 215,
     "eloRanked": 1546,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 79
@@ -1114,7 +1114,7 @@
     "level": 983,
     "eloRanked": 1546,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 80
@@ -1128,7 +1128,7 @@
     "level": 605,
     "eloRanked": 1545,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 81
@@ -1142,7 +1142,7 @@
     "level": 234,
     "eloRanked": 1545,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 82
@@ -1156,7 +1156,7 @@
     "level": 240,
     "eloRanked": 1545,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 83
@@ -1170,7 +1170,7 @@
     "level": 1485,
     "eloRanked": 1543,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 84
@@ -1184,7 +1184,7 @@
     "level": 656,
     "eloRanked": 1541,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 85
@@ -1197,10 +1197,10 @@
     "division": "MASTER",
     "level": 715,
     "eloRanked": 1540,
-    "eloChange": 22,
-    "rankChange": 25,
-    "wins": 4,
-    "losses": 3,
+    "eloChange": 0,
+    "rankChange": 0,
+    "wins": 0,
+    "losses": 0,
     "rank": 86
   },
   {
@@ -1212,7 +1212,7 @@
     "level": 192,
     "eloRanked": 1540,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 87
@@ -1226,7 +1226,7 @@
     "level": 643,
     "eloRanked": 1538,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 88
@@ -1240,7 +1240,7 @@
     "level": 512,
     "eloRanked": 1537,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 89
@@ -1254,24 +1254,10 @@
     "level": 695,
     "eloRanked": 1537,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 90
-  },
-  {
-    "id": 727910,
-    "username": "jghing",
-    "winsRanked": 4,
-    "lossesRanked": 1,
-    "division": "MASTER",
-    "level": 281,
-    "eloRanked": 1536,
-    "eloChange": 10,
-    "rankChange": 10,
-    "wins": 1,
-    "losses": 0,
-    "rank": 91
   },
   {
     "id": 793004,
@@ -1282,10 +1268,10 @@
     "level": 155,
     "eloRanked": 1536,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 92
+    "rank": 91
   },
   {
     "id": 759582,
@@ -1296,10 +1282,10 @@
     "level": 991,
     "eloRanked": 1536,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 93
+    "rank": 92
   },
   {
     "id": 740982,
@@ -1310,10 +1296,10 @@
     "level": 502,
     "eloRanked": 1535,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 94
+    "rank": 93
   },
   {
     "id": 140731,
@@ -1324,10 +1310,10 @@
     "level": 649,
     "eloRanked": 1534,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 95
+    "rank": 94
   },
   {
     "id": 523755,
@@ -1338,10 +1324,10 @@
     "level": 567,
     "eloRanked": 1533,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 96
+    "rank": 95
   },
   {
     "id": 247777,
@@ -1352,10 +1338,10 @@
     "level": 154,
     "eloRanked": 1533,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 97
+    "rank": 96
   },
   {
     "id": 776839,
@@ -1366,10 +1352,10 @@
     "level": 561,
     "eloRanked": 1533,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 98
+    "rank": 97
   },
   {
     "id": 751262,
@@ -1380,10 +1366,10 @@
     "level": 957,
     "eloRanked": 1531,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 99
+    "rank": 98
   },
   {
     "id": 233804,
@@ -1394,10 +1380,10 @@
     "level": 440,
     "eloRanked": 1529,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 100
+    "rank": 99
   },
   {
     "id": 426165,
@@ -1408,10 +1394,10 @@
     "level": 1743,
     "eloRanked": 1529,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 101
+    "rank": 100
   },
   {
     "id": 157239,
@@ -1422,24 +1408,24 @@
     "level": 465,
     "eloRanked": 1528,
     "eloChange": 0,
-    "rankChange": -2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 102
+    "rank": 101
   },
   {
-    "id": 649181,
-    "username": "hiiiiiiiiiiiiim",
-    "winsRanked": 40,
-    "lossesRanked": 51,
+    "id": 727910,
+    "username": "jghing",
+    "winsRanked": 4,
+    "lossesRanked": 2,
     "division": "MASTER",
-    "level": 1288,
+    "level": 282,
     "eloRanked": 1526,
-    "eloChange": 0,
-    "rankChange": -1,
+    "eloChange": -10,
+    "rankChange": -11,
     "wins": 0,
-    "losses": 0,
-    "rank": 103
+    "losses": 1,
+    "rank": 102
   },
   {
     "id": 28271,
@@ -1450,10 +1436,10 @@
     "level": 464,
     "eloRanked": 1525,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 104
+    "rank": 103
   },
   {
     "id": 792872,
@@ -1464,10 +1450,10 @@
     "level": 188,
     "eloRanked": 1525,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 105
+    "rank": 104
   },
   {
     "id": 786689,
@@ -1478,8 +1464,22 @@
     "level": 167,
     "eloRanked": 1525,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 1,
     "wins": 0,
+    "losses": 0,
+    "rank": 105
+  },
+  {
+    "id": 497150,
+    "username": "sries sans",
+    "winsRanked": 2,
+    "lossesRanked": 0,
+    "division": "MASTER",
+    "level": 304,
+    "eloRanked": 1524,
+    "eloChange": 11,
+    "rankChange": 15,
+    "wins": 1,
     "losses": 0,
     "rank": 106
   },
@@ -1492,7 +1492,7 @@
     "level": 924,
     "eloRanked": 1523,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 107
@@ -1506,7 +1506,7 @@
     "level": 333,
     "eloRanked": 1522,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 108
@@ -1520,7 +1520,7 @@
     "level": 252,
     "eloRanked": 1521,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 109
@@ -1534,7 +1534,7 @@
     "level": 623,
     "eloRanked": 1520,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 110
@@ -1548,7 +1548,7 @@
     "level": 1101,
     "eloRanked": 1519,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 111
@@ -1596,20 +1596,6 @@
     "rank": 114
   },
   {
-    "id": 170971,
-    "username": "alexqqq11",
-    "winsRanked": 9,
-    "lossesRanked": 10,
-    "division": "MASTER",
-    "level": 239,
-    "eloRanked": 1516,
-    "eloChange": 0,
-    "rankChange": 0,
-    "wins": 0,
-    "losses": 0,
-    "rank": 115
-  },
-  {
     "id": 374633,
     "username": "Demiplaise",
     "winsRanked": 2,
@@ -1618,10 +1604,10 @@
     "level": 888,
     "eloRanked": 1515,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 116
+    "rank": 115
   },
   {
     "id": 157399,
@@ -1632,10 +1618,10 @@
     "level": 311,
     "eloRanked": 1515,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 117
+    "rank": 116
   },
   {
     "id": 174294,
@@ -1646,10 +1632,10 @@
     "level": 1818,
     "eloRanked": 1515,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 118
+    "rank": 117
   },
   {
     "id": 181453,
@@ -1660,10 +1646,10 @@
     "level": 750,
     "eloRanked": 1514,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 119
+    "rank": 118
   },
   {
     "id": 231019,
@@ -1674,24 +1660,10 @@
     "level": 620,
     "eloRanked": 1513,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 120
-  },
-  {
-    "id": 497150,
-    "username": "sries sans",
-    "winsRanked": 1,
-    "lossesRanked": 0,
-    "division": "MASTER",
-    "level": 303,
-    "eloRanked": 1513,
-    "eloChange": 0,
-    "rankChange": 0,
-    "wins": 0,
-    "losses": 0,
-    "rank": 121
+    "rank": 119
   },
   {
     "id": 772156,
@@ -1702,10 +1674,10 @@
     "level": 394,
     "eloRanked": 1513,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 122
+    "rank": 120
   },
   {
     "id": 270790,
@@ -1716,10 +1688,10 @@
     "level": 126,
     "eloRanked": 1513,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 123
+    "rank": 121
   },
   {
     "id": 748788,
@@ -1730,10 +1702,10 @@
     "level": 557,
     "eloRanked": 1512,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 124
+    "rank": 122
   },
   {
     "id": 745795,
@@ -1744,10 +1716,10 @@
     "level": 549,
     "eloRanked": 1512,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 125
+    "rank": 123
   },
   {
     "id": 780694,
@@ -1758,10 +1730,10 @@
     "level": 125,
     "eloRanked": 1512,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 126
+    "rank": 124
   },
   {
     "id": 741586,
@@ -1772,10 +1744,10 @@
     "level": 738,
     "eloRanked": 1512,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 127
+    "rank": 125
   },
   {
     "id": 649259,
@@ -1786,10 +1758,10 @@
     "level": 1053,
     "eloRanked": 1512,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 128
+    "rank": 126
   },
   {
     "id": 289238,
@@ -1800,10 +1772,10 @@
     "level": 659,
     "eloRanked": 1511,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 129
+    "rank": 127
   },
   {
     "id": 764001,
@@ -1814,10 +1786,10 @@
     "level": 585,
     "eloRanked": 1511,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 130
+    "rank": 128
   },
   {
     "id": 782353,
@@ -1828,10 +1800,10 @@
     "level": 164,
     "eloRanked": 1511,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 131
+    "rank": 129
   },
   {
     "id": 386903,
@@ -1842,10 +1814,10 @@
     "level": 330,
     "eloRanked": 1511,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 132
+    "rank": 130
   },
   {
     "id": 206331,
@@ -1856,10 +1828,10 @@
     "level": 934,
     "eloRanked": 1511,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 133
+    "rank": 131
   },
   {
     "id": 771015,
@@ -1870,10 +1842,10 @@
     "level": 132,
     "eloRanked": 1510,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 134
+    "rank": 132
   },
   {
     "id": 790814,
@@ -1884,10 +1856,10 @@
     "level": 191,
     "eloRanked": 1510,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 135
+    "rank": 133
   },
   {
     "id": 142769,
@@ -1898,10 +1870,10 @@
     "level": 578,
     "eloRanked": 1508,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 136
+    "rank": 134
   },
   {
     "id": 723942,
@@ -1912,10 +1884,10 @@
     "level": 331,
     "eloRanked": 1508,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 137
+    "rank": 135
   },
   {
     "id": 67098,
@@ -1926,10 +1898,10 @@
     "level": 774,
     "eloRanked": 1508,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 138
+    "rank": 136
   },
   {
     "id": 665674,
@@ -1940,10 +1912,10 @@
     "level": 844,
     "eloRanked": 1507,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 139
+    "rank": 137
   },
   {
     "id": 541596,
@@ -1954,10 +1926,10 @@
     "level": 829,
     "eloRanked": 1507,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 140
+    "rank": 138
   },
   {
     "id": 55984,
@@ -1968,10 +1940,10 @@
     "level": 187,
     "eloRanked": 1506,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 141
+    "rank": 139
   },
   {
     "id": 257814,
@@ -1982,10 +1954,10 @@
     "level": 1162,
     "eloRanked": 1505,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 142
+    "rank": 140
   },
   {
     "id": 786076,
@@ -1996,10 +1968,10 @@
     "level": 177,
     "eloRanked": 1505,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 143
+    "rank": 141
   },
   {
     "id": 512212,
@@ -2010,8 +1982,36 @@
     "level": 1632,
     "eloRanked": 1505,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
+    "losses": 0,
+    "rank": 142
+  },
+  {
+    "id": 170971,
+    "username": "alexqqq11",
+    "winsRanked": 9,
+    "lossesRanked": 11,
+    "division": "MASTER",
+    "level": 239,
+    "eloRanked": 1505,
+    "eloChange": -11,
+    "rankChange": -28,
+    "wins": 0,
+    "losses": 1,
+    "rank": 143
+  },
+  {
+    "id": 292494,
+    "username": "Kampfkeks3",
+    "winsRanked": 1,
+    "lossesRanked": 1,
+    "division": "MASTER",
+    "level": 541,
+    "eloRanked": 1504,
+    "eloChange": 12,
+    "rankChange": 52,
+    "wins": 1,
     "losses": 0,
     "rank": 144
   },
@@ -2401,9 +2401,9 @@
     "division": "MASTER",
     "level": 188,
     "eloRanked": 1498,
-    "eloChange": 6,
-    "rankChange": 25,
-    "wins": 1,
+    "eloChange": 0,
+    "rankChange": 0,
+    "wins": 0,
     "losses": 0,
     "rank": 172
   },
@@ -2416,7 +2416,7 @@
     "level": 1043,
     "eloRanked": 1498,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 173
@@ -2430,7 +2430,7 @@
     "level": 390,
     "eloRanked": 1498,
     "eloChange": 0,
-    "rankChange": -1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 174
@@ -2640,7 +2640,7 @@
     "level": 99,
     "eloRanked": 1494,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 189
@@ -2654,7 +2654,7 @@
     "level": 50,
     "eloRanked": 1493,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 190
@@ -2668,7 +2668,7 @@
     "level": 229,
     "eloRanked": 1493,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 191
@@ -2682,7 +2682,7 @@
     "level": 1182,
     "eloRanked": 1493,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 192
@@ -2696,7 +2696,7 @@
     "level": 450,
     "eloRanked": 1493,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 193
@@ -2710,7 +2710,7 @@
     "level": 132,
     "eloRanked": 1493,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 194
@@ -2724,24 +2724,10 @@
     "level": 272,
     "eloRanked": 1492,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 195
-  },
-  {
-    "id": 292494,
-    "username": "Kampfkeks3",
-    "winsRanked": 0,
-    "lossesRanked": 1,
-    "division": "MASTER",
-    "level": 541,
-    "eloRanked": 1492,
-    "eloChange": 0,
-    "rankChange": 2,
-    "wins": 0,
-    "losses": 0,
-    "rank": 196
   },
   {
     "id": 567553,
@@ -2752,10 +2738,10 @@
     "level": 221,
     "eloRanked": 1492,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 197
+    "rank": 196
   },
   {
     "id": 320794,
@@ -2766,10 +2752,10 @@
     "level": 278,
     "eloRanked": 1491,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 198
+    "rank": 197
   },
   {
     "id": 761541,
@@ -2780,10 +2766,10 @@
     "level": 382,
     "eloRanked": 1491,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 199
+    "rank": 198
   },
   {
     "id": 794434,
@@ -2794,10 +2780,10 @@
     "level": 13,
     "eloRanked": 1491,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 200
+    "rank": 199
   },
   {
     "id": 29091,
@@ -2808,10 +2794,10 @@
     "level": 1753,
     "eloRanked": 1491,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 201
+    "rank": 200
   },
   {
     "id": 739051,
@@ -2822,9 +2808,23 @@
     "level": 725,
     "eloRanked": 1491,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
+    "rank": 201
+  },
+  {
+    "id": 649181,
+    "username": "hiiiiiiiiiiiiim",
+    "winsRanked": 40,
+    "lossesRanked": 55,
+    "division": "MASTER",
+    "level": 1288,
+    "eloRanked": 1490,
+    "eloChange": -36,
+    "rankChange": -99,
+    "wins": 0,
+    "losses": 4,
     "rank": 202
   },
   {
@@ -2836,7 +2836,7 @@
     "level": 120,
     "eloRanked": 1490,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 203
@@ -2850,7 +2850,7 @@
     "level": 356,
     "eloRanked": 1490,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 204
@@ -2864,7 +2864,7 @@
     "level": 2893,
     "eloRanked": 1490,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 205
@@ -2878,7 +2878,7 @@
     "level": 1437,
     "eloRanked": 1490,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 206
@@ -2892,7 +2892,7 @@
     "level": 370,
     "eloRanked": 1490,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 207
@@ -2906,7 +2906,7 @@
     "level": 299,
     "eloRanked": 1490,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 208
@@ -2920,7 +2920,7 @@
     "level": 271,
     "eloRanked": 1490,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 209
@@ -2934,7 +2934,7 @@
     "level": 106,
     "eloRanked": 1489,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 210
@@ -2948,7 +2948,7 @@
     "level": 983,
     "eloRanked": 1489,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 211
@@ -2962,7 +2962,7 @@
     "level": 1251,
     "eloRanked": 1486,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 212
@@ -2976,7 +2976,7 @@
     "level": 310,
     "eloRanked": 1486,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 213
@@ -2990,7 +2990,7 @@
     "level": 1705,
     "eloRanked": 1486,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 214
@@ -3004,7 +3004,7 @@
     "level": 346,
     "eloRanked": 1485,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 215
@@ -3018,7 +3018,7 @@
     "level": 296,
     "eloRanked": 1485,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 216
@@ -3032,7 +3032,7 @@
     "level": 1593,
     "eloRanked": 1484,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 217
@@ -3046,7 +3046,7 @@
     "level": 701,
     "eloRanked": 1484,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 218
@@ -3060,24 +3060,10 @@
     "level": 346,
     "eloRanked": 1484,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 219
-  },
-  {
-    "id": 780490,
-    "username": "f3tusmuncher",
-    "winsRanked": 14,
-    "lossesRanked": 18,
-    "division": "MASTER",
-    "level": 190,
-    "eloRanked": 1482,
-    "eloChange": 11,
-    "rankChange": 33,
-    "wins": 1,
-    "losses": 0,
-    "rank": 220
   },
   {
     "id": 687481,
@@ -3091,6 +3077,20 @@
     "rankChange": 1,
     "wins": 0,
     "losses": 0,
+    "rank": 220
+  },
+  {
+    "id": 780490,
+    "username": "f3tusmuncher",
+    "winsRanked": 15,
+    "lossesRanked": 19,
+    "division": "MASTER",
+    "level": 190,
+    "eloRanked": 1481,
+    "eloChange": -1,
+    "rankChange": -1,
+    "wins": 1,
+    "losses": 1,
     "rank": 221
   },
   {
@@ -3102,7 +3102,7 @@
     "level": 4159,
     "eloRanked": 1481,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 222
@@ -3116,7 +3116,7 @@
     "level": 412,
     "eloRanked": 1481,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 223
@@ -3130,7 +3130,7 @@
     "level": 256,
     "eloRanked": 1481,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 224
@@ -3144,7 +3144,7 @@
     "level": 954,
     "eloRanked": 1480,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 225
@@ -3158,7 +3158,7 @@
     "level": 584,
     "eloRanked": 1480,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 226
@@ -3172,7 +3172,7 @@
     "level": 813,
     "eloRanked": 1479,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 227
@@ -3186,7 +3186,7 @@
     "level": 333,
     "eloRanked": 1479,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 228
@@ -3200,7 +3200,7 @@
     "level": 690,
     "eloRanked": 1479,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 229
@@ -3214,7 +3214,7 @@
     "level": 1591,
     "eloRanked": 1479,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 230
@@ -3222,15 +3222,15 @@
   {
     "id": 789870,
     "username": "Beauty Nova",
-    "winsRanked": 23,
-    "lossesRanked": 29,
+    "winsRanked": 24,
+    "lossesRanked": 30,
     "division": "MASTER",
     "level": 292,
     "eloRanked": 1478,
     "eloChange": 0,
-    "rankChange": 1,
-    "wins": 0,
-    "losses": 0,
+    "rankChange": 0,
+    "wins": 1,
+    "losses": 1,
     "rank": 231
   },
   {
@@ -3242,7 +3242,7 @@
     "level": 338,
     "eloRanked": 1477,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 232
@@ -3256,7 +3256,7 @@
     "level": 280,
     "eloRanked": 1477,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 233
@@ -3270,7 +3270,7 @@
     "level": 107,
     "eloRanked": 1477,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 234
@@ -3284,7 +3284,7 @@
     "level": 581,
     "eloRanked": 1476,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 235
@@ -3298,7 +3298,7 @@
     "level": 182,
     "eloRanked": 1476,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 236
@@ -3312,7 +3312,7 @@
     "level": 478,
     "eloRanked": 1476,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 237
@@ -3326,7 +3326,7 @@
     "level": 168,
     "eloRanked": 1476,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 238
@@ -3340,7 +3340,7 @@
     "level": 576,
     "eloRanked": 1475,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 239
@@ -3354,7 +3354,7 @@
     "level": 1007,
     "eloRanked": 1475,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 240
@@ -3368,7 +3368,7 @@
     "level": 873,
     "eloRanked": 1475,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 241
@@ -3382,7 +3382,7 @@
     "level": 120,
     "eloRanked": 1474,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 242
@@ -3396,7 +3396,7 @@
     "level": 1202,
     "eloRanked": 1474,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 243
@@ -3410,7 +3410,7 @@
     "level": 191,
     "eloRanked": 1474,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 244
@@ -3424,7 +3424,7 @@
     "level": 1339,
     "eloRanked": 1474,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 245
@@ -3438,7 +3438,7 @@
     "level": 130,
     "eloRanked": 1474,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 246
@@ -3452,7 +3452,7 @@
     "level": 939,
     "eloRanked": 1474,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 247
@@ -3466,24 +3466,38 @@
     "level": 636,
     "eloRanked": 1473,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 248
   },
   {
-    "id": 771941,
-    "username": "rimuruchaos",
-    "winsRanked": 36,
-    "lossesRanked": 50,
+    "id": 360338,
+    "username": "PixelHavoc",
+    "winsRanked": 5,
+    "lossesRanked": 9,
     "division": "MASTER",
-    "level": 655,
-    "eloRanked": 1472,
-    "eloChange": 4,
-    "rankChange": 11,
+    "level": 614,
+    "eloRanked": 1473,
+    "eloChange": 11,
+    "rankChange": 17,
     "wins": 1,
-    "losses": 1,
+    "losses": 0,
     "rank": 249
+  },
+  {
+    "id": 761098,
+    "username": "Sworduserpap",
+    "winsRanked": 1,
+    "lossesRanked": 4,
+    "division": "MASTER",
+    "level": 59,
+    "eloRanked": 1473,
+    "eloChange": 11,
+    "rankChange": 19,
+    "wins": 1,
+    "losses": 0,
+    "rank": 250
   },
   {
     "id": 786491,
@@ -3494,10 +3508,10 @@
     "level": 225,
     "eloRanked": 1472,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 250
+    "rank": 251
   },
   {
     "id": 444764,
@@ -3508,10 +3522,10 @@
     "level": 361,
     "eloRanked": 1472,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 251
+    "rank": 252
   },
   {
     "id": 474026,
@@ -3522,10 +3536,10 @@
     "level": 1462,
     "eloRanked": 1471,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 252
+    "rank": 253
   },
   {
     "id": 720258,
@@ -3536,10 +3550,10 @@
     "level": 468,
     "eloRanked": 1471,
     "eloChange": 0,
-    "rankChange": 3,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 253
+    "rank": 254
   },
   {
     "id": 725920,
@@ -3549,11 +3563,11 @@
     "division": "MASTER",
     "level": 350,
     "eloRanked": 1470,
-    "eloChange": -28,
-    "rankChange": -80,
+    "eloChange": 0,
+    "rankChange": -1,
     "wins": 0,
-    "losses": 3,
-    "rank": 254
+    "losses": 0,
+    "rank": 255
   },
   {
     "id": 264227,
@@ -3564,10 +3578,10 @@
     "level": 469,
     "eloRanked": 1470,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 255
+    "rank": 256
   },
   {
     "id": 331215,
@@ -3578,10 +3592,24 @@
     "level": 209,
     "eloRanked": 1470,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 256
+    "rank": 257
+  },
+  {
+    "id": 138372,
+    "username": "EroZero",
+    "winsRanked": 9,
+    "lossesRanked": 14,
+    "division": "MASTER",
+    "level": 472,
+    "eloRanked": 1469,
+    "eloChange": 4,
+    "rankChange": 4,
+    "wins": 1,
+    "losses": 1,
+    "rank": 258
   },
   {
     "id": 596051,
@@ -3592,10 +3620,10 @@
     "level": 614,
     "eloRanked": 1469,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 257
+    "rank": 259
   },
   {
     "id": 357405,
@@ -3606,10 +3634,10 @@
     "level": 345,
     "eloRanked": 1468,
     "eloChange": 0,
-    "rankChange": 3,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 258
+    "rank": 260
   },
   {
     "id": 778410,
@@ -3620,10 +3648,10 @@
     "level": 190,
     "eloRanked": 1468,
     "eloChange": 0,
-    "rankChange": 3,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 259
+    "rank": 261
   },
   {
     "id": 213307,
@@ -3634,37 +3662,9 @@
     "level": 515,
     "eloRanked": 1468,
     "eloChange": 0,
-    "rankChange": 3,
+    "rankChange": -2,
     "wins": 0,
     "losses": 0,
-    "rank": 260
-  },
-  {
-    "id": 497467,
-    "username": "MixasFox",
-    "winsRanked": 0,
-    "lossesRanked": 4,
-    "division": "MASTER",
-    "level": 319,
-    "eloRanked": 1466,
-    "eloChange": -28,
-    "rankChange": -72,
-    "wins": 0,
-    "losses": 3,
-    "rank": 261
-  },
-  {
-    "id": 138372,
-    "username": "EroZero",
-    "winsRanked": 8,
-    "lossesRanked": 13,
-    "division": "MASTER",
-    "level": 471,
-    "eloRanked": 1465,
-    "eloChange": -9,
-    "rankChange": -18,
-    "wins": 0,
-    "losses": 1,
     "rank": 262
   },
   {
@@ -3676,7 +3676,7 @@
     "level": 550,
     "eloRanked": 1464,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 263
@@ -3690,7 +3690,7 @@
     "level": 1170,
     "eloRanked": 1463,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 264
@@ -3704,24 +3704,10 @@
     "level": 700,
     "eloRanked": 1463,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 265
-  },
-  {
-    "id": 360338,
-    "username": "PixelHavoc",
-    "winsRanked": 4,
-    "lossesRanked": 9,
-    "division": "MASTER",
-    "level": 614,
-    "eloRanked": 1462,
-    "eloChange": -9,
-    "rankChange": -11,
-    "wins": 0,
-    "losses": 1,
-    "rank": 266
   },
   {
     "id": 298672,
@@ -3732,10 +3718,10 @@
     "level": 1911,
     "eloRanked": 1462,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 267
+    "rank": 266
   },
   {
     "id": 775221,
@@ -3746,24 +3732,10 @@
     "level": 1183,
     "eloRanked": 1462,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 268
-  },
-  {
-    "id": 761098,
-    "username": "Sworduserpap",
-    "winsRanked": 0,
-    "lossesRanked": 4,
-    "division": "MASTER",
-    "level": 58,
-    "eloRanked": 1462,
-    "eloChange": 0,
-    "rankChange": 0,
-    "wins": 0,
-    "losses": 0,
-    "rank": 269
+    "rank": 267
   },
   {
     "id": 792663,
@@ -3774,10 +3746,24 @@
     "level": 183,
     "eloRanked": 1461,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 2,
     "wins": 0,
     "losses": 0,
-    "rank": 270
+    "rank": 268
+  },
+  {
+    "id": 771941,
+    "username": "rimuruchaos",
+    "winsRanked": 37,
+    "lossesRanked": 52,
+    "division": "MASTER",
+    "level": 655,
+    "eloRanked": 1461,
+    "eloChange": -11,
+    "rankChange": -20,
+    "wins": 1,
+    "losses": 2,
+    "rank": 269
   },
   {
     "id": 760173,
@@ -3791,7 +3777,7 @@
     "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 271
+    "rank": 270
   },
   {
     "id": 765052,
@@ -3805,7 +3791,7 @@
     "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 272
+    "rank": 271
   },
   {
     "id": 791655,
@@ -3815,11 +3801,11 @@
     "division": "MASTER",
     "level": 261,
     "eloRanked": 1460,
-    "eloChange": -1,
-    "rankChange": -2,
-    "wins": 1,
-    "losses": 1,
-    "rank": 273
+    "eloChange": 0,
+    "rankChange": 1,
+    "wins": 0,
+    "losses": 0,
+    "rank": 272
   },
   {
     "id": 693229,
@@ -3830,10 +3816,10 @@
     "level": 1105,
     "eloRanked": 1459,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 274
+    "rank": 273
   },
   {
     "id": 36193,
@@ -3844,10 +3830,10 @@
     "level": 334,
     "eloRanked": 1458,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 275
+    "rank": 274
   },
   {
     "id": 504989,
@@ -3858,10 +3844,10 @@
     "level": 272,
     "eloRanked": 1458,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 276
+    "rank": 275
   },
   {
     "id": 789415,
@@ -3872,10 +3858,10 @@
     "level": 205,
     "eloRanked": 1458,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 277
+    "rank": 276
   },
   {
     "id": 116908,
@@ -3886,10 +3872,10 @@
     "level": 506,
     "eloRanked": 1458,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 278
+    "rank": 277
   },
   {
     "id": 51746,
@@ -3900,10 +3886,10 @@
     "level": 287,
     "eloRanked": 1457,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 279
+    "rank": 278
   },
   {
     "id": 756016,
@@ -3914,10 +3900,10 @@
     "level": 407,
     "eloRanked": 1457,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 280
+    "rank": 279
   },
   {
     "id": 381138,
@@ -3928,10 +3914,10 @@
     "level": 429,
     "eloRanked": 1457,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 281
+    "rank": 280
   },
   {
     "id": 396261,
@@ -3942,10 +3928,10 @@
     "level": 539,
     "eloRanked": 1457,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 282
+    "rank": 281
   },
   {
     "id": 494442,
@@ -3956,10 +3942,10 @@
     "level": 99,
     "eloRanked": 1457,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 283
+    "rank": 282
   },
   {
     "id": 783946,
@@ -3970,10 +3956,10 @@
     "level": 171,
     "eloRanked": 1456,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 284
+    "rank": 283
   },
   {
     "id": 316285,
@@ -3984,10 +3970,10 @@
     "level": 813,
     "eloRanked": 1454,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 285
+    "rank": 284
   },
   {
     "id": 694545,
@@ -3998,10 +3984,10 @@
     "level": 150,
     "eloRanked": 1454,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 286
+    "rank": 285
   },
   {
     "id": 792679,
@@ -4012,10 +3998,10 @@
     "level": 113,
     "eloRanked": 1454,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 287
+    "rank": 286
   },
   {
     "id": 773875,
@@ -4026,10 +4012,10 @@
     "level": 573,
     "eloRanked": 1453,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 288
+    "rank": 287
   },
   {
     "id": 794299,
@@ -4040,10 +4026,10 @@
     "level": 103,
     "eloRanked": 1452,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 289
+    "rank": 288
   },
   {
     "id": 212050,
@@ -4054,10 +4040,10 @@
     "level": 222,
     "eloRanked": 1452,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 290
+    "rank": 289
   },
   {
     "id": 671760,
@@ -4068,10 +4054,10 @@
     "level": 255,
     "eloRanked": 1452,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 291
+    "rank": 290
   },
   {
     "id": 758030,
@@ -4082,10 +4068,10 @@
     "level": 206,
     "eloRanked": 1452,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 292
+    "rank": 291
   },
   {
     "id": 794461,
@@ -4096,10 +4082,10 @@
     "level": 68,
     "eloRanked": 1452,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 293
+    "rank": 292
   },
   {
     "id": 311292,
@@ -4110,10 +4096,10 @@
     "level": 515,
     "eloRanked": 1451,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 294
+    "rank": 293
   },
   {
     "id": 634661,
@@ -4124,10 +4110,10 @@
     "level": 510,
     "eloRanked": 1451,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 295
+    "rank": 294
   },
   {
     "id": 405844,
@@ -4138,10 +4124,10 @@
     "level": 1072,
     "eloRanked": 1451,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 296
+    "rank": 295
   },
   {
     "id": 543485,
@@ -4152,10 +4138,10 @@
     "level": 1148,
     "eloRanked": 1450,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 297
+    "rank": 296
   },
   {
     "id": 648671,
@@ -4166,10 +4152,10 @@
     "level": 1338,
     "eloRanked": 1450,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 298
+    "rank": 297
   },
   {
     "id": 534607,
@@ -4180,10 +4166,10 @@
     "level": 472,
     "eloRanked": 1449,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
-    "rank": 299
+    "rank": 298
   },
   {
     "id": 433472,
@@ -4194,9 +4180,23 @@
     "level": 116,
     "eloRanked": 1449,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": 1,
     "wins": 0,
     "losses": 0,
+    "rank": 299
+  },
+  {
+    "id": 497467,
+    "username": "MixasFox",
+    "winsRanked": 0,
+    "lossesRanked": 6,
+    "division": "MASTER",
+    "level": 320,
+    "eloRanked": 1448,
+    "eloChange": -18,
+    "rankChange": -39,
+    "wins": 0,
+    "losses": 2,
     "rank": 300
   },
   {
@@ -4298,6 +4298,20 @@
     "rank": 307
   },
   {
+    "id": 760389,
+    "username": "DuckRoguer",
+    "winsRanked": 11,
+    "lossesRanked": 19,
+    "division": "MASTER",
+    "level": 420,
+    "eloRanked": 1438,
+    "eloChange": 0,
+    "rankChange": 1,
+    "wins": 1,
+    "losses": 1,
+    "rank": 308
+  },
+  {
     "id": 578639,
     "username": "Aqua (SHINY)",
     "winsRanked": 14,
@@ -4306,21 +4320,7 @@
     "level": 513,
     "eloRanked": 1438,
     "eloChange": 0,
-    "rankChange": 0,
-    "wins": 0,
-    "losses": 0,
-    "rank": 308
-  },
-  {
-    "id": 760389,
-    "username": "DuckRoguer",
-    "winsRanked": 10,
-    "lossesRanked": 18,
-    "division": "MASTER",
-    "level": 419,
-    "eloRanked": 1438,
-    "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
     "rank": 309
@@ -4340,6 +4340,20 @@
     "rank": 310
   },
   {
+    "id": 640372,
+    "username": "Integ2",
+    "winsRanked": 3,
+    "lossesRanked": 11,
+    "division": "MASTER",
+    "level": 309,
+    "eloRanked": 1436,
+    "eloChange": 12,
+    "rankChange": 5,
+    "wins": 1,
+    "losses": 0,
+    "rank": 311
+  },
+  {
     "id": 195655,
     "username": "Voidbear",
     "winsRanked": 11,
@@ -4348,10 +4362,10 @@
     "level": 1563,
     "eloRanked": 1433,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 311
+    "rank": 312
   },
   {
     "id": 754396,
@@ -4362,10 +4376,10 @@
     "level": 163,
     "eloRanked": 1430,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 312
+    "rank": 313
   },
   {
     "id": 617378,
@@ -4376,10 +4390,10 @@
     "level": 621,
     "eloRanked": 1428,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 313
+    "rank": 314
   },
   {
     "id": 688058,
@@ -4390,10 +4404,10 @@
     "level": 273,
     "eloRanked": 1425,
     "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 314
+    "rank": 315
   },
   {
     "id": 308797,
@@ -4404,21 +4418,7 @@
     "level": 598,
     "eloRanked": 1424,
     "eloChange": 0,
-    "rankChange": 0,
-    "wins": 0,
-    "losses": 0,
-    "rank": 315
-  },
-  {
-    "id": 640372,
-    "username": "Integ2",
-    "winsRanked": 2,
-    "lossesRanked": 11,
-    "division": "MASTER",
-    "level": 309,
-    "eloRanked": 1424,
-    "eloChange": 0,
-    "rankChange": 0,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
     "rank": 316
@@ -4670,7 +4670,7 @@
     "level": 869,
     "eloRanked": 1390,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 334
@@ -4684,7 +4684,7 @@
     "level": 753,
     "eloRanked": 1389,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 335
@@ -4698,7 +4698,7 @@
     "level": 1177,
     "eloRanked": 1388,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 336
@@ -4712,7 +4712,7 @@
     "level": 311,
     "eloRanked": 1388,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 337
@@ -4726,7 +4726,7 @@
     "level": 889,
     "eloRanked": 1385,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 338
@@ -4740,7 +4740,7 @@
     "level": 193,
     "eloRanked": 1384,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 339
@@ -4754,7 +4754,7 @@
     "level": 470,
     "eloRanked": 1382,
     "eloChange": 0,
-    "rankChange": 2,
+    "rankChange": 0,
     "wins": 0,
     "losses": 0,
     "rank": 340
@@ -4767,11 +4767,25 @@
     "division": "MASTER",
     "level": 222,
     "eloRanked": 1380,
-    "eloChange": -2,
+    "eloChange": 0,
     "rankChange": 0,
-    "wins": 1,
-    "losses": 2,
+    "wins": 0,
+    "losses": 0,
     "rank": 341
+  },
+  {
+    "id": 782852,
+    "username": "Denderson",
+    "winsRanked": 8,
+    "lossesRanked": 23,
+    "division": "MASTER",
+    "level": 175,
+    "eloRanked": 1379,
+    "eloChange": 9,
+    "rankChange": 1,
+    "wins": 2,
+    "losses": 2,
+    "rank": 342
   },
   {
     "id": 755845,
@@ -4782,23 +4796,9 @@
     "level": 110,
     "eloRanked": 1373,
     "eloChange": 0,
-    "rankChange": 1,
+    "rankChange": -1,
     "wins": 0,
     "losses": 0,
-    "rank": 342
-  },
-  {
-    "id": 782852,
-    "username": "Denderson",
-    "winsRanked": 6,
-    "lossesRanked": 21,
-    "division": "MASTER",
-    "level": 174,
-    "eloRanked": 1370,
-    "eloChange": -23,
-    "rankChange": -9,
-    "wins": 0,
-    "losses": 3,
     "rank": 343
   },
   {
@@ -4837,10 +4837,10 @@
     "division": "MASTER",
     "level": 232,
     "eloRanked": 1322,
-    "eloChange": 7,
+    "eloChange": 0,
     "rankChange": 0,
-    "wins": 1,
-    "losses": 1,
+    "wins": 0,
+    "losses": 0,
     "rank": 346
   },
   {
@@ -4861,14 +4861,14 @@
     "id": 142844,
     "username": "Essisten",
     "winsRanked": 13,
-    "lossesRanked": 69,
+    "lossesRanked": 71,
     "division": "MASTER",
-    "level": 1280,
-    "eloRanked": 1148,
-    "eloChange": 12,
+    "level": 1281,
+    "eloRanked": 1138,
+    "eloChange": -10,
     "rankChange": 0,
-    "wins": 1,
-    "losses": 1,
+    "wins": 0,
+    "losses": 2,
     "rank": 348
   }
 ]
